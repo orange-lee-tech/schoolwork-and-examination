@@ -18,12 +18,16 @@ First public workshop of the Central South University AI Association · 27 Decem
 
 **Try a question.** Download and extract the repository. Open the local [example](demo/index.html) in a browser with its neighboring files intact. Search for 时间常数, inspect the source, then hide it and attempt the question. GitHub displays the source code.
 
-- [现场八环节与交接条件 / Workshop sequence](docs/runbook.md)
+- [会前准备与协作说明（Word） / Preparation brief](workshop/preparation.docx)
+- [目标层后验设计 / Evidence-led learning design](docs/method.md)
+- [同题分流与彩排案例 / Rehearsal cases](docs/cases.md)
+- [四类对话指令 / Role prompts](templates/prompts.md)
+- [六段现场流程与交接条件 / Workshop sequence](docs/runbook.md)
 - [文件包与四类对话 / Data and conversation roles](docs/operations.md)
 - [目标层设计与复杂层展望 / Learning design](docs/design.md)
 - [个人设计与验收记录 / Design and review worksheet](templates/review.md)
 - [维护与变更记录 / Maintenance and decisions](docs/governance.md)
 
-学习资料请保留在仓库外的个人工作区。示例题和评分点均为自拟，不代表任何课程的实际考核要求。
+日常学习资料建议在个人目录处理，获准公开的材料可按维护说明归档。示例题和评分点均为自拟，不代表任何课程的实际考核要求。
 
-Keep personal course material outside this public repository. The example question and scoring criteria are illustrative.
+Use a separate working directory and archive materials cleared for public release. The example question and scoring criteria are illustrative.
