@@ -10,9 +10,13 @@ First public workshop of the Central South University AI Association · 27 Decem
 
 | 层次 / Level | 使用者能做什么 / User task | 定位 / Scope |
 |---|---|---|
-| 离线知识库与检索 / Offline retrieval | 断网搜索，找到原文和出处 / Find the original source offline | 基础交付 / Baseline |
+| 离线知识库与检索 / Offline retrieval | 本地集中存放、离线查阅 / All materials in one place offline | 基础交付 / Baseline |
 | 离线学习台 / Offline study | 看题、回忆、对照得分步骤、换条件验证 / Recall, check steps and handle variants | 核心目标 / Main goal |
 | 联网 AI 导学 / Connected tutor | 以本地学习台为依据，在对话中定位、讲解与追问 / Guide discussion from local material | 可选展望 / Optional concept |
+
+先读一整套往年期末卷，按当期大纲校准；没有整卷就从完整复习大纲开始。仅有 PPT 时，先逐份核对课件，自拟大纲，再组一套标明模拟性质的预测练习卷，答案和覆盖表分开保存。首要目标是通过考试。逐项掌握必会基础、常规题与难题中可独立完成的小问，高区分度拓展留待以后。
+
+Start with a complete past paper or the current revision outline. If slides are the only source, label any generated outline and practice paper as provisional. Prioritize the fundamentals needed to pass.
 
 **现场入口** · [下载单文件 HTML 手册](https://github.com/orange-lee-tech/schoolwork-and-examination/raw/refs/heads/main/workshop/guide.html)。保存后用浏览器打开，六段实操、分批处理、四类对话与三个检查点都在文件内。先作判断，再按需改写参考句。
 
@@ -22,7 +26,7 @@ First public workshop of the Central South University AI Association · 27 Decem
 
 **Three ways to begin** · Open [demo/start.html](demo/start.html) locally to try a worked example, a first step or an independent attempt.
 
-**先试一题。** 下载仓库并解压，用浏览器打开 [示例入口](demo/index.html) 所在的本地文件，保留同目录下的其他文件。先按“时间常数”查来源，再收起资料独立作答。GitHub 文件页只展示源码。
+**局部示例。** 下载仓库并解压，用浏览器打开 [示例入口](demo/index.html) 所在的本地文件，保留同目录下的其他文件。先按“时间常数”查来源，再收起资料独立作答。GitHub 文件页只展示源码。
 
 **Try a question.** Download and extract the repository. Open the local [example](demo/index.html) in a browser with its neighboring files intact. Search for 时间常数, inspect the source, then hide it and attempt the question. GitHub displays the source code.
 
