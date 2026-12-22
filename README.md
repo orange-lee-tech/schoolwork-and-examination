@@ -18,7 +18,7 @@ First public workshop of the Central South University AI Association · 27 Decem
 
 Start with a complete past paper or the current revision outline. If slides are the only source, label any generated outline and practice paper as provisional. Prioritize the fundamentals needed to pass.
 
-**现场入口** · [下载单文件 HTML 手册](https://github.com/orange-lee-tech/schoolwork-and-examination/raw/refs/heads/main/workshop/guide.html)。保存后用浏览器打开，六段实操、分批处理、四类对话与三个检查点都在文件内。先作判断，再按需改写参考句。
+**现场入口** · [下载单文件 HTML 手册](https://github.com/orange-lee-tech/schoolwork-and-examination/raw/refs/heads/main/workshop/guide.html)。保存后用浏览器打开，参与者只需这一个文件。内含流程图、完整跟做材料、三科背题与刷题示范、考场预演、六阶段实操和排障。先作判断，再按需改写参考句。
 
 **Field guide** · [Download the self-contained HTML guide](https://github.com/orange-lee-tech/schoolwork-and-examination/raw/refs/heads/main/workshop/guide.html) and open it in a browser. Choose the task before adapting a prompt.
 
