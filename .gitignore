@@ -1,0 +1,10 @@
+# Local teaching material and machine-specific state
+/private/
+/workspace/
+/raw/
+/local-data/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+~$*
