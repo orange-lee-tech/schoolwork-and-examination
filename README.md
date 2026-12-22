@@ -14,6 +14,10 @@ First public workshop of the Central South University AI Association · 27 Decem
 | 离线学习台 / Offline study | 看题、回忆、对照得分步骤、换条件验证 / Recall, check steps and handle variants | 核心目标 / Main goal |
 | 联网 AI 导学 / Connected tutor | 以本地学习台为依据，在对话中定位、讲解与追问 / Guide discussion from local material | 可选展望 / Optional concept |
 
+**现场入口** · [下载单文件 HTML 手册](https://github.com/orange-lee-tech/schoolwork-and-examination/raw/refs/heads/main/workshop/guide.html)。保存后用浏览器打开，六段实操、分批处理、四类对话与三个检查点都在文件内。先作判断，再按需改写参考句。
+
+**Field guide** · [Download the self-contained HTML guide](https://github.com/orange-lee-tech/schoolwork-and-examination/raw/refs/heads/main/workshop/guide.html) and open it in a browser. Choose the task before adapting a prompt.
+
 **三种起点演示** · 解压后打开 [demo/start.html](demo/start.html)，尝试不同的帮助程度，核对后按本人表现选择下一步。
 
 **Three ways to begin** · Open [demo/start.html](demo/start.html) locally to try a worked example, a first step or an independent attempt.
