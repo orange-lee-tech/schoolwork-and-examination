@@ -14,11 +14,19 @@ First public workshop of the Central South University AI Association · 27 Decem
 | 离线学习台 / Offline study | 看题、回忆、对照得分步骤、换条件验证 / Recall, check steps and handle variants | 核心目标 / Main goal |
 | 联网 AI 导学 / Connected tutor | 以本地学习台为依据，在对话中定位、讲解与追问 / Guide discussion from local material | 可选展望 / Optional concept |
 
+**三种起点演示** · 解压后打开 [demo/start.html](demo/start.html)，尝试不同的帮助程度，核对后按本人表现选择下一步。
+
+**Three ways to begin** · Open [demo/start.html](demo/start.html) locally to try a worked example, a first step or an independent attempt.
+
 **先试一题。** 下载仓库并解压，用浏览器打开 [示例入口](demo/index.html) 所在的本地文件，保留同目录下的其他文件。先按“时间常数”查来源，再收起资料独立作答。GitHub 文件页只展示源码。
 
 **Try a question.** Download and extract the repository. Open the local [example](demo/index.html) in a browser with its neighboring files intact. Search for 时间常数, inspect the source, then hide it and attempt the question. GitHub displays the source code.
 
 - [会前准备与协作说明（Word） / Preparation brief](workshop/preparation.docx)
+- [三种起点与 12 类学习障碍 / Starting points and obstacles](docs/entry.md)
+- [六阶段核心提示词 / Stage prompts](templates/stages.md)
+- [学习科学与设计边界 / Learning science](docs/learning-science.md)
+- [考试特征工程 / Exam analysis](docs/exam.md) · [CSV 样表 / Example records](templates/items.csv)
 - [目标层后验设计 / Evidence-led learning design](docs/method.md)
 - [同题分流与彩排案例 / Rehearsal cases](docs/cases.md)
 - [四类对话指令 / Role prompts](templates/prompts.md)

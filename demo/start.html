@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三种起点 · 过程控制</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#143b39;background:#f4f4ec;font:17px/1.7 system-ui}
+main{width:min(92%,740px);margin:5vh auto}a,small{color:#306961}h1{font-size:clamp(26px,5vw,36px);margin:.4em 0}
+h2{font-size:20px;margin:.4em 0}button{font:inherit;cursor:pointer;padding:.55em .85em;border:1px solid #63867d;color:#15463e;background:white;border-radius:8px;margin:.25em .25em .25em 0}
+button[aria-pressed=true],#check{color:white;background:#076254}section{background:white;padding:5%;margin:1em 0;border-radius:16px}
+aside{border-left:4px solid #c68732;padding:.6em 1em;background:#fff5de;margin:1em 0}
+#guide{color:#065346;padding:.75em;background:#e7f3eb}#status{font-size:15px}button:focus-visible{outline:3px solid #cb6800}
+</style>
+<main>
+<small>过程控制　/　自拟练习　·　不计分</small>
+<h1>这道题，从哪里开始？</h1>
+<nav aria-label="选择起点"><button id="learn">先看示范</button><button id="try">我试第一步</button><button id="solve">独立作答</button></nav>
+<section aria-live="polite">
+<h2 id="name"></h2>
+<p id="task"></p>
+<aside id="example"></aside>
+<p id="action"></p>
+<button id="hint">给一点提示</button><button id="check">写完了，核对</button>
+<p hidden id="guide"></p>
+<div hidden id="feedback">
+<strong id="answer"></strong>
+<p>对照纸上的原答，最符合哪种情况？</p>
+<button id="stuck">仍不知怎么开始</button><button id="miss">中间漏了一步</button><button id="done">步骤都写出了</button>
+</div>
+<p id="status"></p>
+</section>
+<p id="next" role="status"></p>
+<a href="index.html">查原文与其他练习 ↗</a>
+<p><small>切换入口会换题并收起答案。自评只影响本次建议，刷新后清除。三题均为练习，请另选未见题验收。</small></p>
+</main>
+<script src="start.js"></script>
+</html>
